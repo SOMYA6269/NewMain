@@ -256,6 +256,45 @@
 }
 
 /* -------------------------------- */
+/*         ACCOUNT & CTA            */
+/* -------------------------------- */
+.nav-cta {
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4) !important;
+  color: #ffffff !important;
+  padding: 0.5rem 1.25rem !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.25);
+}
+
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.35) !important;
+  background: linear-gradient(135deg, #7c3aed, #0891b2) !important;
+}
+
+.nav-account {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  padding: 0.35rem 0.5rem !important;
+}
+
+.account-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* -------------------------------- */
 /*        RESPONSIVE RULES          */
 /* -------------------------------- */
 @media (max-width: 960px) {

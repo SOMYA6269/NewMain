@@ -1,17 +1,20 @@
 import { useState, useEffect, useRef } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import Home from './pages/Home'
-import Features from './pages/Features'
-import Pricing from './pages/Pricing'
-import Demo from './pages/Demo'
-import FreeTrial from './pages/FreeTrial'
-import UpcomingTools from './pages/UpcomingTools'
-import SupportPages from './pages/SupportPages'
-import CompanyPages from './pages/CompanyPages'
-import LegalPages from './pages/LegalPages'
-import SplashScreen from './components/SplashScreen'
+import Home from './src/pages/Home'
+import Features from './src/pages/Features'
+import Pricing from './src/pages/Pricing'
+import Demo from './src/pages/Demo'
+import FreeTrial from './src/pages/FreeTrial'
+import UpcomingTools from './src/pages/UpcomingTools'
+import SupportPages from './src/pages/SupportPages'
+import CompanyPages from './src/pages/CompanyPages'
+import LegalPages from './src/pages/LegalPages'
+import GroceryStudio from './src/pages/GroceryStudio'
+import Account from './src/pages/Account'
+import Profile from './src/pages/Profile'
+import SplashScreen from './src/components/SplashScreen'
+import { AuthProvider } from './src/context/AuthContext'
 import './App.css'
-import GroceryStudio from './pages/GroceryStudio'
 
 function AppContent() {
   const [showSplash, setShowSplash] = useState(false)
@@ -44,6 +47,8 @@ function AppContent() {
         <Route path="/support/:page" element={<SupportPages />} />
         <Route path="/company/:page" element={<CompanyPages />} />
         <Route path="/legal/:page" element={<LegalPages />} />
+        <Route path="/account" element={<Account />} />
+        <Route path="/account/profile" element={<Profile />} />
       </Routes>
     </>
   )
@@ -51,9 +56,11 @@ function AppContent() {
 
 function App() {
   return (
-    <div className="app">
-      <AppContent />
-    </div>
+    <AuthProvider>
+      <div className="app">
+        <AppContent />
+      </div>
+    </AuthProvider>
   )
 }
 

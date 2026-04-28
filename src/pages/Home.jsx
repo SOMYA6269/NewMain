@@ -2,6 +2,9 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import Testimonials from '../components/Testimonials'
+import Newsletter from '../components/Newsletter'
+import DashboardPreview from '../components/DashboardPreview'
 import './Home.css'
 import manageVideo from '../assets/images/manage.mp4'
 
@@ -29,6 +32,53 @@ const CAPABILITIES = [
     title: 'Deploy & Scale',
     description: 'One-click deployment. Scale from prototype to production with enterprise-grade infrastructure.',
     icon: '⚙️',
+  },
+]
+
+const FEATURES_HIGHLIGHT = [
+  {
+    title: 'Smart Inventory Management',
+    description: 'Track stock levels in real-time with automated alerts for low inventory and expiring products.',
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+        <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+        <line x1="12" y1="22.08" x2="12" y2="12" />
+      </svg>
+    ),
+  },
+  {
+    title: 'AI-Powered Billing',
+    description: 'Voice-enabled billing with smart product suggestions and automated invoice generation.',
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+        <line x1="1" y1="10" x2="23" y2="10" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Customer Insights',
+    description: 'Understand buying patterns, manage credit, and build loyalty with personalized experiences.',
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Financial Reports',
+    description: 'Comprehensive profit analysis, expense tracking, and GST-ready financial statements.',
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <line x1="12" y1="20" x2="12" y2="10" />
+        <line x1="18" y1="20" x2="18" y2="4" />
+        <line x1="6" y1="20" x2="6" y2="16" />
+      </svg>
+    ),
   },
 ]
 
@@ -104,12 +154,6 @@ export default function Home() {
                     aria-label="Drag and Drop Software Tools Demo"
                   />
                 </div>
-                <div className="connection-lines">
-                  <svg className="connections">
-                    <path d="M50 100 Q150 50 250 100" stroke="currentColor" fill="none" strokeWidth="2" />
-                    <path d="M250 100 Q350 150 450 100" stroke="currentColor" fill="none" strokeWidth="2" />
-                  </svg>
-                </div>
               </div>
             </div>
           </div>
@@ -134,6 +178,34 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Features Highlight */}
+        <section className="features-highlight-section">
+          <div className="container-new">
+            <div className="section-header-new">
+              <span className="section-label">Features</span>
+              <h2>Everything You Need to Run Your Business</h2>
+              <p>From inventory to billing, customer management to analytics - all in one platform</p>
+            </div>
+            <div className="features-highlight-grid">
+              {FEATURES_HIGHLIGHT.map((feature) => (
+                <div key={feature.title} className="feature-highlight-card">
+                  <div className="feature-icon">{feature.icon}</div>
+                  <h4>{feature.title}</h4>
+                  <p>{feature.description}</p>
+                </div>
+              ))}
+            </div>
+            <div className="features-cta">
+              <Link to="/features" className="btn btn-secondary">
+                Explore All Features
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* Dashboard Preview */}
+        <DashboardPreview />
+
         {/* Tools Showcase */}
         <section className="tools-showcase">
           <div className="container-new">
@@ -154,6 +226,12 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* Testimonials */}
+        <Testimonials />
+
+        {/* Newsletter */}
+        <Newsletter />
 
         {/* CTA Section */}
         <section className="cta-section-new">

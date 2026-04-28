@@ -1,9 +1,8 @@
 .footer {
-  background: var(--color-surface);
-  color: var(--color-text);
-  padding: 3rem 0 2rem;
-  margin-top: 3rem;
-  border-top: 1px solid var(--color-border);
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 4rem 0 2rem;
+  margin-top: 0;
 }
 
 .footer-content {
@@ -40,23 +39,29 @@
   font-weight: 700;
   letter-spacing: -0.01em;
   margin: 0;
-  color: var(--color-text);
+  color: #ffffff;
 }
 
 .footer-brand .brand-text p {
   margin: 0;
   font-size: 0.9rem;
-  color: var(--color-muted);
+  color: #94a3b8;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .footer-description {
-  color: var(--color-muted);
+  color: #94a3b8;
   font-size: 0.95rem;
   line-height: 1.7;
   margin: 0;
+}
+
+.footer-brand .footer-social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
 }
 
 .footer-links {
@@ -70,7 +75,7 @@
 }
 
 .footer-section h4 {
-  color: var(--color-text);
+  color: #ffffff;
   font-size: 0.95rem;
   font-weight: 600;
   margin-bottom: 1rem;
@@ -78,7 +83,7 @@
 
 .footer-section a {
   display: block;
-  color: var(--color-muted);
+  color: #94a3b8;
   text-decoration: none;
   font-size: 0.95rem;
   margin-bottom: 0.6rem;
@@ -86,39 +91,21 @@
 }
 
 .footer-section a:hover {
-  color: var(--color-primary-700);
+  color: #8b5cf6;
   transform: translateX(4px);
 }
 
 .footer-bottom {
-  margin-top: 2.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--color-border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1.5rem;
-  flex-wrap: wrap;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  text-align: center;
 }
 
 .footer-bottom p {
-  color: var(--color-muted);
+  color: #64748b;
   font-size: 0.9rem;
   margin: 0;
-}
-
-.footer-bottom p a {
-  color: var(--color-primary);
-  text-decoration: none;
-}
-
-.footer-bottom p a:hover {
-  text-decoration: underline;
-}
-
-.footer-social {
-  display: flex;
-  gap: 0.75rem;
 }
 
 .social-link {
@@ -128,10 +115,10 @@
   align-items: center;
   justify-content: center;
   border-radius: 12px;
-  background: var(--color-surface-muted);
-  border: 1px solid var(--color-border);
-  color: var(--color-primary-700);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
+  transition: all 0.2s ease;
 }
 
 .social-link svg {
@@ -141,8 +128,9 @@
 
 .social-link:hover {
   transform: translateY(-3px);
-  border-color: rgba(37, 99, 235, 0.4);
-  box-shadow: 0 16px 30px rgba(37, 99, 235, 0.15);
+  background: rgba(139, 92, 246, 0.2);
+  border-color: rgba(139, 92, 246, 0.4);
+  color: #8b5cf6;
 }
 
 @media (max-width: 768px) {

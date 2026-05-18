@@ -1,4 +1,4 @@
-@import './SharedStyles.css';
+@import '../SharedStyles.css';
 
 .demo-page {
   min-height: 100vh;

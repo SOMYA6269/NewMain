@@ -1,4 +1,4 @@
-@import './SharedStyles.css';
+@import '../SharedStyles.css';
 
 .trial-page {
   min-height: 100vh;

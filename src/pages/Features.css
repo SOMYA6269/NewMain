@@ -1,4 +1,4 @@
-@import './SharedStyles.css';
+@import '../SharedStyles.css';
 
 .features-page {
   min-height: 100vh;

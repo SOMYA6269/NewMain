@@ -1,4 +1,4 @@
-@import './SharedStyles.css';
+@import '../SharedStyles.css';
 
 .grocery-page {
   background: linear-gradient(180deg, #f8fafc 0%, #e0f2fe 45%, #eef2ff 100%);

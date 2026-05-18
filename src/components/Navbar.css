@@ -21,12 +21,12 @@
   position: sticky;
   top: 0;
   width: 100%;
-  background: rgba(255, 255, 255, 0.92);
-  border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+  background: var(--gradient-nav);
+  border-bottom: 1px solid var(--color-border);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   z-index: 1000;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.3s ease;
 }
 
 .navbar.scrolled {
@@ -59,7 +59,7 @@
   align-items: center;
   gap: 0.6rem;
   text-decoration: none;
-  color: #0f172a;
+  color: var(--color-text);
   flex: 1;
   overflow: hidden;
 }
@@ -76,7 +76,7 @@
   border-radius: 10px;
   padding: 0.25rem;
   object-fit: contain;
-  background: rgba(226, 232, 240, 0.5);
+  background: var(--color-surface-muted);
 }
 
 .brand-text {
@@ -107,8 +107,9 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: white;
-  border: 1px solid rgba(226, 232, 240, 0.9);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
   font-size: 1.25rem;
   cursor: pointer;
   align-items: center;
@@ -134,18 +135,18 @@
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
-  color: #6b7280;
+  color: var(--color-muted);
   transition: 0.2s;
 }
 
 .nav-link:hover {
-  color: var(--accent);
-  background: rgba(59, 130, 246, 0.1);
+  color: var(--color-primary);
+  background: rgba(139, 92, 246, 0.1);
 }
 
 .nav-link.active {
-  color: var(--accent);
-  background: rgba(59, 130, 246, 0.18);
+  color: var(--color-primary);
+  background: rgba(139, 92, 246, 0.15);
 }
 
 /* -------------------------------- */
@@ -292,6 +293,56 @@
   color: #ffffff;
   font-size: 0.95rem;
   font-weight: 700;
+}
+
+/* -------------------------------- */
+/*          NAV ACTIONS             */
+/* -------------------------------- */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-actions-mobile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* -------------------------------- */
+/*         THEME TOGGLE             */
+/* -------------------------------- */
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.theme-toggle svg {
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover svg {
+  transform: rotate(15deg);
 }
 
 /* -------------------------------- */

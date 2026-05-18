@@ -1,6 +1,7 @@
 .testimonials-section {
   padding: clamp(4rem, 8vw, 6rem) 0;
-  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  background: var(--color-surface-muted);
+  transition: background-color 0.3s ease;
 }
 
 .testimonials-header {
@@ -25,13 +26,13 @@
 .testimonials-header h2 {
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 800;
-  color: #0f172a;
+  color: var(--color-text);
   margin: 0 0 0.75rem;
 }
 
 .testimonials-header p {
   font-size: clamp(1rem, 2vw, 1.15rem);
-  color: #64748b;
+  color: var(--color-muted);
   max-width: 550px;
   margin: 0 auto;
 }
@@ -44,15 +45,15 @@
 }
 
 .testimonial-card {
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 20px;
   padding: 1.75rem;
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  box-shadow: var(--shadow-card);
 }
 
 .testimonial-card:hover {
@@ -70,7 +71,7 @@
 .testimonial-content {
   font-size: 1rem;
   line-height: 1.7;
-  color: #374151;
+  color: var(--color-text-secondary);
   margin: 0;
   flex: 1;
 }
@@ -80,7 +81,7 @@
   align-items: center;
   gap: 0.875rem;
   padding-top: 1rem;
-  border-top: 1px solid #f1f5f9;
+  border-top: 1px solid var(--color-border);
 }
 
 .author-avatar {
@@ -104,12 +105,12 @@
 
 .author-info strong {
   font-size: 0.95rem;
-  color: #0f172a;
+  color: var(--color-text);
 }
 
 .author-info span {
   font-size: 0.85rem;
-  color: #64748b;
+  color: var(--color-muted);
 }
 
 .testimonials-stats {
@@ -146,9 +147,9 @@
   background-clip: text;
 }
 
-.stat-label {
+.testimonials-section .stat-label {
   font-size: 0.85rem;
-  color: #64748b;
+  color: var(--color-muted);
   font-weight: 500;
 }
 

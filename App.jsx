@@ -14,6 +14,7 @@ import Account from './src/pages/Account'
 import Profile from './src/pages/Profile'
 import SplashScreen from './src/components/SplashScreen'
 import { AuthProvider } from './src/context/AuthContext'
+import { ThemeProvider } from './src/context/ThemeContext'
 import './App.css'
 
 function AppContent() {
@@ -56,11 +57,13 @@ function AppContent() {
 
 function App() {
   return (
-    <AuthProvider>
-      <div className="app">
-        <AppContent />
-      </div>
-    </AuthProvider>
+    <ThemeProvider>
+      <AuthProvider>
+        <div className="app">
+          <AppContent />
+        </div>
+      </AuthProvider>
+    </ThemeProvider>
   )
 }
 

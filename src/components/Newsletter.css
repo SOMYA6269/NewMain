@@ -1,6 +1,7 @@
 .newsletter-section {
   padding: clamp(3rem, 6vw, 5rem) 0;
-  background: #ffffff;
+  background: var(--color-surface);
+  transition: background-color 0.3s ease;
 }
 
 .newsletter-card {
@@ -28,14 +29,14 @@
 .newsletter-content h2 {
   font-size: clamp(1.75rem, 3.5vw, 2.25rem);
   font-weight: 800;
-  color: #0f172a;
+  color: var(--color-text);
   margin: 0 0 0.75rem;
 }
 
 .newsletter-content p {
   font-size: 1rem;
   line-height: 1.7;
-  color: #64748b;
+  color: var(--color-muted);
   max-width: 500px;
   margin: 0 auto;
 }
@@ -58,10 +59,11 @@
   min-width: 250px;
   max-width: 350px;
   padding: 1rem 1.25rem;
-  border: 2px solid #e5e7eb;
+  border: 2px solid var(--color-border);
   border-radius: 12px;
   font-size: 1rem;
-  background: #ffffff;
+  background: var(--color-surface);
+  color: var(--color-text);
   transition: all 0.2s ease;
 }
 
@@ -72,7 +74,7 @@
 }
 
 .form-row input::placeholder {
-  color: #9ca3af;
+  color: var(--color-muted);
 }
 
 .form-row button {
@@ -100,7 +102,7 @@
 
 .form-note {
   font-size: 0.85rem;
-  color: #9ca3af;
+  color: var(--color-muted);
   margin: 0;
 }
 
